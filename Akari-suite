@@ -1,0 +1,13 @@
+Akari-Suite/
+├── build.gradle.kts
+├── settings.gradle.kts
+├── gradle.properties
+├── app/
+│   ├── build.gradle.kts
+│   └── src/main/
+│       ├── AndroidManifest.xml
+│       └── java/dev/akari/suite/
+│           └── MainActivity.kt
+└── .github/
+    └── workflows/
+        └── build-apk.yml
